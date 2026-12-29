@@ -1,0 +1,6 @@
+/build/native/
+/build/dependencies/sdl-runtime/
+/build/dependencies/tcl/official-build/
+/build/dependencies/tcl/official-install/
+/build/package/
+__pycache__/

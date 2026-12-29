@@ -1,0 +1,50 @@
+{
+  "font_file": "DejaVuSansCondensed-Bold.ttf",
+  "font_sha256": "8d9984f4eaae48bb3677966491b55538738283c1de177d60df1681a1b7844ffc",
+  "font_name": [
+    "DejaVu Sans",
+    "Condensed Bold"
+  ],
+  "license": "DejaVu/Bitstream Vera; accompanying distribution notice",
+  "atlas_size": 512,
+  "pixel_size": 56,
+  "orientation": "bottom-up",
+  "orientation_scores": {
+    "bottom-up": 0.6082275414736734,
+    "top-down": 0.2785182927605084
+  },
+  "control_glyphs": {
+    "1": "O",
+    "2": "U",
+    "3": "Y",
+    "4": "A",
+    "5": "\u2190",
+    "6": "\u2192",
+    "7": " ",
+    "8": " "
+  },
+  "reviewed_control_references": [
+    "src/engine/hud_training.c:369: print_instruction(Localize(\"Press the \\x04 button\", \"\"), 1);",
+    "src/engine/hud_training.c:412: print_instruction(Localize(\"Hold down \\x01 to accumulate enough energy\", \"\"), 1);",
+    "src/engine/hud_training.c:434: print_instruction(Localize(\"Release \\x01 to jump!\", \"\"), 1);",
+    "src/engine/gui_abstraction.c:121: #define LEFT_ARROW \"\\x05\"",
+    "src/engine/gui_abstraction.c:122: #define RIGHT_ARROW \"\\x06\"",
+    "src/engine/keyboard_util.c:60: { \"backspace\",  { '\\010',            False } },",
+    "src/engine/gui_mgr.c:91: #define LEFT_ARROW\t\"\\x05\"",
+    "src/engine/gui_mgr.c:92: #define RIGHT_ARROW\t\"\\x06\"",
+    "src/engine/platform.h:7: #define OUYA_O_BUTTON\t\"\\x01 \"",
+    "src/engine/platform.h:8: #define OUYA_U_BUTTON\t\"\\x02 \"",
+    "src/engine/platform.h:9: #define OUYA_Y_BUTTON\t\"\\x03 \"",
+    "src/engine/platform.h:10: #define OUYA_A_BUTTON\t\"\\x04 \"",
+    "src/engine/race_select.c:419: #define LEFT_ARROW \"\\x05\"",
+    "src/engine/race_select.c:420: #define RIGHT_ARROW \"\\x06\""
+  ],
+  "control_slots_7_8": "unused by explicit escape audit; blank placeholders",
+  "source": "new rasterization; no inherited font pixels or glyph metrics copied",
+  "legacy_files_to_remove_from_public_stage": [
+    "trebuchet.tfm",
+    "trebuchet_outline.png",
+    "trebuchet_white.png",
+    "trebuchet_red.png"
+  ]
+}

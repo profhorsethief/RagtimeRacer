@@ -1,0 +1,19 @@
+Scott Joplin portrait, originally published American Musician, June 17, 1907.
+Photographer unknown. Image source: Library of Congress.
+https://www.loc.gov/item/n50039880/scott-joplin-1868-1917/
+https://commons.wikimedia.org/wiki/File:Scott_Joplin_1907.jpg
+https://upload.wikimedia.org/wikipedia/commons/1/18/Scott_Joplin_1907.jpg
+Wikimedia Commons identifies this photo as public domain in the United States.
+Pack image: 200x260 PNG encoding of the retrieved historical photograph.
+Review international distribution status as part of the pending release audit.
+
+Tux portrait: existing original Ragtime Racer application icon from the
+accepted branding stage, copied unchanged. No external Tux artwork needed.
+
+Historical references:
+https://missouriencyclopedia.org/people/joplin-scott
+https://www.scottjoplin.org/ragtime-foundation/scott-joplin-biography
+https://syncopatedtimes.com/centenary-fund-for-scott-joplin-memorial/
+https://www.oscars.org/oscars/ceremonies/1974
+https://www.grammy.com/songs/the-entertainer/
+https://www.pulitzer.org/winners/scott-joplin

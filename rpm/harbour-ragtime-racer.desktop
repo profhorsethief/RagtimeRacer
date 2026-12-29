@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Ragtime Racer
+Comment=The Missing Songbook
+Icon=harbour-ragtime-racer
+Exec=/usr/bin/harbour-ragtime-racer
+Terminal=false
+Categories=Game;SportsGame;
+X-Nemo-Application-Type=no-invoker
+
+[X-Sailjail]
+Sandboxing=Disabled

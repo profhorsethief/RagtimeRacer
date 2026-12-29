@@ -1,0 +1,6 @@
+Engine source revision: 4ae9f28008918c70356d1c17747e352a10f19237
+Upstream revision: 9aa01af457f6ec7f1a5bf003e0d790b597dfc1e2
+Accepted engine SHA256: 78c4b1e69de840687d8c27325d06130f2d4f48de23ef0887d6db894de1743b8a
+Corresponding source: ragtime-racer-1.0.0-source.tar.gz
+Release: https://github.com/profhorsethief/RagtimeRacer/releases/tag/v1.0.0
+The source was independently compiled in the Sailfish AArch64 SDK during v0.7.0 acceptance. The v1.0.0 packaging changes only the version and release documentation.
